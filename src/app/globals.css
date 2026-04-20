@@ -1,11 +1,11 @@
 :root {
-  --background: #000000;
+  --background: #0d1b3e; /* Lighter Navy */
   --foreground: #ffffff;
   --accent: #00ff66;
   --accent-muted: rgba(0, 255, 102, 0.1);
-  --card-bg: #0a0a0a;
-  --border: #1a1a1a;
-  --secondary: #888888;
+  --card-bg: #162447;
+  --border: #24345d;
+  --secondary: #cbd5e1;
 }
 
 * {
@@ -18,10 +18,12 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  overflow-y: auto;
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-outfit), sans-serif;
   scroll-behavior: smooth;
+  margin: 0;
 }
 
 body {
@@ -42,7 +44,7 @@ p {
 
 /* Glassmorphism & UI Elements */
 .glass {
-  background: rgba(10, 10, 10, 0.7);
+  background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border);
@@ -50,12 +52,10 @@ p {
 
 .neon-text {
   color: var(--accent);
-  text-shadow: 0 0 10px rgba(0, 255, 102, 0.3);
 }
 
 .neon-border {
   border: 1px solid var(--accent);
-  box-shadow: 0 0 15px rgba(0, 255, 102, 0.2);
 }
 
 /* Animations */
